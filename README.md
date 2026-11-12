@@ -77,4 +77,4 @@ Source code is in a private repository. This repo serves as a public project ove
 
 **Mehmet Aras** — Senior Frontend Engineer
 - [arasmehmet.com](https://arasmehmet.com)
-- [LinkedIn](https://linkedin.com/in/arasmehmet7)
+- [LinkedIn](https://linkedin.com/in/arasxmehmet)
