@@ -1,8 +1,8 @@
-# devpick.co
+# devpick
 
 **Data-driven npm package comparisons. Real stats, no guesswork.**
 
-[Live Site](https://devpick.co)
+[Live Site](https://dp.arasmehmet.com)
 
 ![devpick](screenshot.png)
 
